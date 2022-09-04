@@ -1,1 +1,1 @@
-Welcome to the xeoncraft wiki!
+Welcome to the XeonCraft Wiki!
