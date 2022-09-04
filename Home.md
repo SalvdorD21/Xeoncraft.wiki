@@ -1,1 +1,1 @@
-Welcome to the XeonCraft Wiki!
+Welcome to the XeonCraft Wiki!  Open the Pages tab to continue.
