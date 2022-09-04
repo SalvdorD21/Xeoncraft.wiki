@@ -1,0 +1,198 @@
+[]()/town
+---------
+
+-   /town
+    -   - Shows a player their town's town screen.
+    -   ? - Shows /town commands available.
+    -   {town} - Shows a player another town's town screen.
+    -   here - Shows you the town screen of the town in which you stand.
+    -   leave - Leaves a town.
+    -   list
+        - by name {page #} - order alpabetically.
+        - by resident {page #} - order by town with most residents.
+        - by balance {page #} - order by town with the highest nation bank balance.
+        - by townblocks {page #} - order towns by how many townblocks they have claimed.
+        - by online {page #} - order by how many players are online at that moment.
+        - by open {page #} - lists open towns first, in order of most residents to least residents.
+        - by public {page #} - lists public towns first, in order of most residents to least residents.
+        - by ruined {page #} - lists ruined towns first, in order of most residents to least residents.
+        - by bankrupt {page #} - lists bankrupt towns first, in order of most residents to least residents.
+        - by founded {page #} - order by founded date, oldest first.
+    -   online - Shows players in your town which are online.
+    -   plots {townname} - Shows a helpful list of plots and their types/revenue which are owned by the town.
+    -   new {townname} - Creates a new town.
+    -   add {resident} .. {resident} - Mayor command to add residents to your town.
+    -   kick {resident} .. {resident} - Mayor command to remove residents from your town.
+    -   invite - Show a list of players who've been sent invites to your town.
+        -   sent - Show a list of players who've been sent invites to your town.
+        -   received - Show a list of invites your town has received from nations.
+        -   accept {nationname} - Accept an invite to join a nation.
+        -   deny {nationname} - Deny an invite to join a nation.
+        -   {playername} - Send an invite to a player to join your town.
+    -   spawn - Teleports you to your town's spawn.
+    -   spawn {town} - Teleports you to another town's spawn.
+    -   claim - Mayor command to claim the townblock in which you stand for your town.
+        -   outpost <#|{name}|{name:#} - Claims an outpost for your town. {name} uses the plot name. {name:#} is used when a plot name begins with a number.
+        -   {# (radius around current position)} - Claims an area of townblocks around you for your town.
+        -   auto - Claims as many townblocks around you as is possible given money in townbank and available townblocks.
+    -   unclaim - Mayor command to unclaim the townblock in which you stand.
+        -   all - Mayor command to unclaim all townblocks.
+        -   {# (radius around current position)} - Command to unclaim an area of townblocks around you.
+        -   outpost - Used to unclaim glitched outposts on MySQL Towny servers pre-0.92.0.0
+    -   withdraw {$} - Removes money from town bank.
+    -   deposit {$} - Adds money from player to the town bank.
+    -   baltop {townname} - Opens a book displaying the richest players in a town.
+    -   bankhistory {#} - Opens a book GUI with # number of transactions listed, showing the town bank history.
+    -   buy
+        -   bonus {amount} - Buys available bonus townblocks.
+    -   allylist {townname} - Displays a list of allies for the Town.
+    -   enemylist {townname} - Displays a list of enemies for the Town.
+    -   delete {town name} - Admin/Mayor command to delete a town from towny's data folder's files.
+    -   merge {town name} - {town name} is the town which will be merged into the town owned by the mayor using the command.
+    -   outlawlist {town} - Displays a list of outlaws for a town.
+    -   outlaw {add/remove} {name} - Adds or removes an outlaw from a town's outlaw list
+    -   outpost
+        -   {# (where # equals the corresponding outpost's number)} - Teleports to an outpost.
+        -   {list} - lists your town's outposts.
+    -   plotgrouplist {townname} {page #} - Lists a town's plotgroups with forsale and price indicated.
+    -   purge {days} - Kicks residents from the town who have been inactive for the given number of days, exempts npcs and mayors.
+    -   ranklist {townname} - Displays residents and their ranks, optional townname to view another town's rank list.
+    -   rank {add|remove} {playername} {rankname} - Grants or removes a rank to a resident of the town.
+    -   reclaim - allows a resident to reclaim their ruined town.
+    -   reslist {townname} - See a FULL list of all residents in a town.
+    -   say {msg} - Broadcast a message to online town members.
+    -   set
+        -   board 
+            - {message} - Sets message seen by residents upon logging in.
+            - none - Sets an empty board which will not be seen on login or in the /town status screen.
+        -   mayor {resident} - Mayor command to give mayor status to another resident.
+        -   homeblock - Sets the homeblock and spawn of your town.
+        -   spawn - Sets the town spawn, must be done inside the homeblock.
+        -   spawncost - Set the cost of spawning to a public town. Doesn't affect town residents, nation members and nation-allies.
+        -   mapcolor {color} - Sets a town's mapcolor seen in the dynmap.
+        -   name {name} - Change your town's name.
+        -   outpost - Resets the outpost's spawn point to the player location. Must be used in an existing outpost plot.
+        -   perm
+            -   {on/off} - Edits the perm line on the town screen. [See here for details.](https://github.com/TownyAdvanced/Towny/wiki/How-Towny-Works#towny-plot-perms)
+            -   {resident/ally/outsider} {on/off}
+            -   {build/destroy/switch/itemuse} {on/off}
+            -   {resident/ally/outsider} {build/destroy/switch/itemuse} {on/off}
+            -   reset - This takes the perm line seen in the /town screen and applies it to all plots owned by the town.
+        -   tag {upto4character} - Sets the town's tag, which is sometimes used on that chat line.
+            -   clear - Clears the tag set for the town.
+        -   taxes {$} - Sets taxes collected from each resident daily. Also sets percentage if taxpercent is toggled on.
+        -   taxpercentcap {$} - The maximum amount that can be taken when taxpercent is enabled.
+        -   plottax {$} - Set taxes collected from each resident daily, per plot that they own.
+        -   plotprice {$} - Sets default cost of plot for the town.
+        -   shopprice {$} - Sets default cost of a shopplot for the town.
+        -   shoptax {$} - Set taxes collected from each resident daily, per shopplot that they own.
+        -   embassyprice {$} - Sets default cost of a embassy plot for the town.
+        -   embassytax {$} - Set taxes collected from each resident daily, per embassy plot that they own.
+        -   title {name} {titlegoeshere} - Mayor command to add a Title to a member of the town.
+        -   surname {name} {surnamegoeshere} - Mayor command to add a Suffix to a member of the town.
+        -   primaryjail - Sets your town's primary jail.
+
+    -   toggle
+        -   explosion - Turn on/off explosions in town.
+        -   fire - Turn on/off firespread in town.
+        -   mobs - Turn on/off hostile mobspawning in town.
+        -   public - Turn on/off public /town spawning and the co-ordinates of the town's homeblock in the /town screen.
+        -   pvp - Turn on/off pvp in town.
+        -   taxpercent - Turn on/off taxing by percent/flatrate.
+        -   nationzone - Turn on/off the town's NationZone.
+        -   open - Turn on/off public joining to your town.
+    -   join {townname} - Command to join a town that doesn't require invites.
+    -   jail
+        -   list - Shows jail number, name, coord, cellcount and which jail is the primary jail.
+        -   {name} - Jails the given player for 1 hour, must be a resident of your own town.
+        -   {name} {hours} - Jails the given player for the given hours.
+        -   {name} {hours} {jail} - Jails the given player for the given hours, in the given jail plot (which is a number.)
+        -   {name} {hours} {jail} {cell} - Jails the given player for the given hours, in the given jail plot and jail cell (which are both numbers.)
+    -   unjail {name} - Unjails someone in your town's jail.
+    -   trust 
+        -   add {name} - Adds a player as Trusted to the entire town.
+        -   remove {name} - Removes a player from being Trusted by the entire town.
+        -   list - Displays a list of trusted players for the town.
+
+
+[]()/nation
+-----------
+
+-   /nation
+    -   - Shows a player their nation's nation screen.
+    -   ? - Shows /nation commands.
+    -   list 
+        - by name {page #} - order alpabetically.
+        - by resident {page #} - order by nation with most residents across all towns.
+        - by balance {page #} - order by nation with the highest nation bank balance.
+        - by towns {page #} - order by nation with the most towns.
+        - by townblocks {page #} - order nations by how many townblocks their towns have collectively claimed.
+        - by online {page #} - order by how many players are online at that moment.
+        - by open {page #} - ordered by open first, number of residents second.
+        - by public {page #} - order by public first, number of residents second.
+        - by founded {page #} - order by founded date, oldest first.
+    -   online - Shows players in your nation which are online.
+    -   {nation} - Shows a player the /nation screen of another nation.
+    -   leave - Mayor command to leave the nation they are a part of.
+    -   withdraw {$} - King command to remove money from the nation bank.
+    -   deposit {$} - King command to add money to the nation bank.
+    -   baltop {nationname} - Opens a book displaying the richest players in a nation.
+    -   bankhistory {#} - Opens a book GUI with # number of transactions listed, showing the nation bank history.
+    -   deposit {$} {townname} - King command to add money to the bank of a town who is in the nation.
+    -   new
+        -   {nationname} - Mayor command to create a nation.
+    -   rank - Command to set assistant/custom ranks in the nation.
+    -   add {town} .. {town} - Invites/Adds a town to your nation.
+    -   kick {town} .. {town} - Removes a town from your nation.
+    -   delete {nation} - Deletes your nation.
+    -   invite - Show a list of invites sent.
+        -   help - Show a list of invites sent.
+        -   sent - Show a list of invites sent.
+        -   {town} - Invites a town to a nation.
+    -   ally - Show a list of nation alliance invites sent.
+        -   add {nation} .. {nation} - Add a nation to your nation's ally list.
+        -   remove {nation} .. {nation} - Removes a nation from your nation's ally list.
+        -   accept {nationname} - Accepts an invitation to ally from another nation.
+        -   deny {nationname} - Denies an invitation to ally from another nation.
+        -   sent - Show a list of nation alliance invites sent.
+        -   received - Show a list of nation alliance invites received.
+    -   enemy
+        -   add {nation} .. {nation} - Add a nation to your nation's enemy list.
+        -   remove {nation} .. {nation} - Removes a nation from your nation's enemy list.
+    -   rank {add|remove} {playername} {rankname} - Grants or removes a rank to a resident of the nation.
+    -   say {msg} - Broadcast a message to online nation members.
+    -   set
+        -   king {resident} - King command to change the king of the nation.
+        -   capital {town} - Sets the capitol and king of the nation.
+        -   board 
+            - {message} - Sets message seen by residents upon logging in.
+            - none - Sets an empty board which will not be seen on login or in the /nation status screen.
+        -   taxes {$} - Sets nationtax applied to the towns within the nation.
+        -   name {name} - Sets the nation's name.
+        -   spawn - Sets the nation spawn point.
+        -   spawncost - Sets the cost of public spawns to that nation's spawn point. No effect on members of the nation or nation-allies
+        -   title {name} {titlegoeshere} - King command to add a Title to a member of the nation.
+        -   surname {name} {surnamegoeshere} - King command to add a Suffix to a member of the nation.
+        -   tag {upto4character} - Sets the nation's tag, which is sometimes used on that chat line.
+            -   clear - Clears the tag set for the nation.
+        -   mapcolor {color} - Sets the colour seen on the dynmap-towny webpage.
+    -   toggle
+        -   neutral - Sets whether your nation will pay daily to be neutral during towny war.
+        -   open - Sets the nation to be open, so that any town can join without an invite.
+    -   join {nation}
+        - Used by a town mayor to join an open nation.
+    -   merge {nationname}
+        -   Requests the given nation to merge into your nation.
+        -   Can only be used by the nation king, and requires the king of the other nation to be online to accept the merger.
+        -   The soon-to-be-ex-king will receive a confirmation message asking if they will accept the dissolution of their nation.
+        -   If accepted the towns of the nation transfer to the remaining nation. The nation's bank money is also transferred.
+    -   ranklist {nationname} - Displays residents and their ranks, optional nationname to view another nation's rank list.        
+    -   townlist (nation)
+        -   (nation) is optional, to show townlist of a nation you aren't a part of.
+        -   lists all towns in a nation.
+    -   allylist (nation)
+        -   (nation) is optional, to show allylist of a nation you aren't a part of.
+        -   lists all allies of a nation.
+    - enemylist (nation)
+        -   (nation) is optional, to show enemylist of a nation you aren't a part of.
+        -   lists all enemies of a nation.
