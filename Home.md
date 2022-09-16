@@ -10,3 +10,18 @@ Here are the essential commands for the server.
 
 -   /back
     -   - Allows a player to go back to a past location, it can also be used to go back to where the player died.
+
+-   /ah
+    -   - Opens the Auction House where players can sell as an open market.
+
+-   /balance
+    -   - Shows the current balance of the player.
+
+-   /jobs
+    -   - Shows the player the available jobs to get income.
+
+-   /tpa PlayerName
+    -   - Teleports the player to the desired person (the desired person has to accept in order to teleport).
+
+-   /tpahere PlayerName
+    -   - Teleports the desired person to your current location (the desired person has to accept in order to teleport).
