@@ -12,7 +12,7 @@ Here are the essential commands for the server.
     -   Allows a player to go back to a past location, it can also be used to go back to where the player died.
 
 -   /ah
-    -   Opens the Auction House where players can sell as an open market.
+    -   Opens the Auction House where players can sell items as an open market.
 
 -   /balance
     -   Shows the current balance of the player.
