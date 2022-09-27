@@ -1,6 +1,9 @@
 []()More Ores Types
 ---------
 
+-   /moreores
+    -   Shows the More Ores help menu.
+
 -   **Overworld Ores**
 
 ![](https://www.spigotmc.org/attachments/overworldores2-png.566026/)
