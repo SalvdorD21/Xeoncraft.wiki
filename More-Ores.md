@@ -16,7 +16,8 @@
 
 ![](https://www.spigotmc.org/attachments/endmoreores_50-jpg.566042/)
 
--   **Other Items**
+[]()Other Items
+---------
 
 **Chestplate of the Drowned**: A chest plate that provides haste for 10 seconds when the player goes underwater. The duration can be changed in the config. Crafted from Liquid Ingots.
 
