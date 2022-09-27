@@ -17,6 +17,7 @@
 ![](https://www.spigotmc.org/attachments/endmoreores_50-jpg.566042/)
 
 -   **Other Items**
+
 Chestplate of the Drowned: A chest plate that provides haste for 10 seconds when the player goes underwater. The duration can be changed in the config. Crafted from Liquid Ingots
 Dolphin Pants: Leggings that provide dolphin's grace for 20 seconds when the player goes underwater. The duration can be changed in the config. Crafted from Liquid Ingots
 Noncombustible Boots: Boots that provide fire resistance for a total of 65 seconds, 1 second at a time. The time can be multiplied in the config. Crafted from Liquid Ingots
