@@ -20,7 +20,7 @@ Here are the essential commands for the server.
 -   /balance
     -   Shows the current balance of the player.
 
--   /jobs
+-   /jobs browse
     -   Shows the player the available jobs to get income.
 
 -   /tpa PlayerName
