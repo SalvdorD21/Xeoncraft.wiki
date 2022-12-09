@@ -11,7 +11,7 @@
 
 -   **Guardian Armour**
 
-![](https://www.spigotmc.org/attachments/guardianarmour-png.596355/)
+![GuardianArmour](https://user-images.githubusercontent.com/99938966/206777276-13e7484d-3ee0-4f81-ba12-ab959f9fd803.png)
 
 -   **Ravager Armour**
 
