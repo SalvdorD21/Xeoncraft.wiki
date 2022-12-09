@@ -22,4 +22,4 @@
 
 If the Player has the boots which have been combined with a wither skull or dragon head or a conduit (Crafting only works if the item is dragged in, not when shift is clicked), the boots will emit cool particles (configurable size, amount, and color) and will also grant the player with a little extra speed. This can be made using any type of Netherite Boots.
 
-![](https://www.spigotmc.org/attachments/particles-png.596357/)
+![particles](https://user-images.githubusercontent.com/99938966/206777685-e9a798bf-cdc1-4d69-9fa1-0628b8a0ae07.png)
