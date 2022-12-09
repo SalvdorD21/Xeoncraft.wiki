@@ -10,11 +10,11 @@
 
 -   **Nether Ores**
 
-![](https://www.spigotmc.org/attachments/nethermoreores-png.589777/)
+![NetherMoreOres](https://user-images.githubusercontent.com/99938966/206778156-fd0bccad-94c4-4dc3-9ec4-745b95539b5f.png)
 
 -   **End Ores**
 
-![](https://www.spigotmc.org/attachments/endmoreores_50-jpg.566042/)
+![EndMoreOres_50](https://user-images.githubusercontent.com/99938966/206778338-600e70c5-4f52-40c2-bdea-0ce5f5f81e79.jpg)
 
 []()Other Items
 ---------
