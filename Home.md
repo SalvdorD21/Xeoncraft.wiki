@@ -2,8 +2,11 @@ Welcome to the XeonCraft Wiki!
 
 Here are the essential commands for the server.
 
+-   /lobby
+    -   Send the player to the server lobby.
+
 -   /sethome
-    -   sets the current player location as your home for easy teleport.
+    -   Sets the current player location as your home for easy teleport.
 
 -   /home
     -   Teleports the player to the house set (If not moving).
@@ -28,3 +31,6 @@ Here are the essential commands for the server.
 
 -   /dynmap
     -   Places the URL of the dynmap in chat.
+
+-   /music
+    -   Opens a GUI with music to hear.
