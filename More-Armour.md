@@ -7,7 +7,7 @@
 
 -   **Wither Armour**
 
-![](https://www.spigotmc.org/attachments/witherarmour-png.596339/)
+![WitherArmour](https://user-images.githubusercontent.com/99938966/206777080-d553a09a-7644-4d79-945b-1309978d204b.png)
 
 -   **Guardian Armour**
 
