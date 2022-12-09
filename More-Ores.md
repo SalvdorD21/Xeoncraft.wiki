@@ -6,7 +6,7 @@
 
 -   **Overworld Ores**
 
-![](https://www.spigotmc.org/attachments/overworldores2-png.566026/)
+![OverworldOres2](https://user-images.githubusercontent.com/99938966/206777933-343d5721-1a86-4bdf-be64-e760050217e7.png)
 
 -   **Nether Ores**
 
