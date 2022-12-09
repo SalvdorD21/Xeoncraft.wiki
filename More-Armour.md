@@ -3,7 +3,7 @@
 
 -   **Ender Dragon Armour**
 
-![](https://www.spigotmc.org/attachments/enderdragonarmour-png.596330/)
+![EnderDragonArmour](https://user-images.githubusercontent.com/99938966/206776820-a3c227aa-c936-4b54-8230-04bfe2652e1d.png)
 
 -   **Wither Armour**
 
