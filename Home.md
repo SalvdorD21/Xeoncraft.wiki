@@ -23,6 +23,9 @@ Here are the essential commands for the server.
 -   /jobs browse
     -   Shows the player the available jobs to get income.
 
+-   /jobs join JobName
+    -   Joins the player to the job selected.
+
 -   /tpa PlayerName
     -   Teleports the player to the desired person (the desired person has to accept in order to teleport).
 
